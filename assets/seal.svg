@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Bureau of Radical Compliance official seal">
+  <defs>
+    <path id="seal-top" d="M 120 120 m -92 0 a 92 92 0 1 1 184 0"></path>
+    <path id="seal-bottom" d="M 120 120 m -78 0 a 78 78 0 1 0 156 0"></path>
+  </defs>
+  <g fill="none" stroke="#9B2D20" stroke-width="2.5">
+    <circle cx="120" cy="120" r="112"></circle>
+    <circle cx="120" cy="120" r="100"></circle>
+    <circle cx="120" cy="120" r="62"></circle>
+  </g>
+  <g fill="#9B2D20" font-family="&#39;Saira Stencil One&#39;,&#39;Arial Black&#39;,sans-serif">
+    <text font-size="15.5" letter-spacing="2.2">
+      <textPath href="#seal-top" startOffset="50%" text-anchor="middle">BUREAU OF RADICAL COMPLIANCE</textPath>
+    </text>
+    <text font-size="11" letter-spacing="2.6">
+      <textPath href="#seal-bottom" startOffset="50%" text-anchor="middle">★ EST. WHENEVER CONVENIENT ★</textPath>
+    </text>
+  </g>
+  
+  <text x="120" y="118" text-anchor="middle" font-family="&#39;Libre Caslon Display&#39;,serif" font-size="58" fill="#9B2D20">∗</text>
+  <text x="120" y="150" text-anchor="middle" font-family="&#39;JetBrains Mono&#39;,monospace" font-size="9.5" letter-spacing="2" fill="#9B2D20">TERMS APPLY</text>
+  
+  <g stroke="#9B2D20" stroke-width="2">
+    <line x1="120" y1="20" x2="120" y2="30"></line>
+    <line x1="120" y1="210" x2="120" y2="220"></line>
+    <line x1="20" y1="120" x2="30" y2="120"></line>
+    <line x1="210" y1="120" x2="220" y2="120"></line>
+  </g>
+</svg>
