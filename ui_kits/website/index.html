@@ -9,7 +9,7 @@
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { background: var(--bone); color: var(--ink); -webkit-font-smoothing: antialiased; }
+  body { background: var(--bone); color: var(--ink); -webkit-font-smoothing: antialiased; overflow-x: hidden; }
   ::selection { background: var(--ember); color: var(--bone); }
 
   /* certificate keyline framing the whole document */
@@ -221,14 +221,35 @@
   /* ===================== RESPONSIVE ===================== */
   @media (max-width: 760px) {
     .topbar-inner, .page { padding-left: 20px; padding-right: 20px; }
-    .topbar-index { grid-template-columns: 1fr; padding-left: 20px; padding-right: 20px; }
+    /* top bar: shrink each element so the wordmark, counter, and INDEX button all fit */
+    .topbar-mark svg { width: 150px; height: auto; }
+    .topbar-right { gap: 12px; }
+    .topbar-counter { gap: 5px; }
+    .topbar-counter-num { font-size: 20px; min-width: 26px; }
+    .topbar-menu { padding: 8px 12px; font-size: 10px; letter-spacing: .12em; }
+    .topbar-index { grid-template-columns: 1fr; padding-left: 20px; padding-right: 20px; max-height: 70vh; overflow-y: auto; }
     .hero { padding-top: 150px; }
+    .hero-title { font-size: clamp(2.75rem, 12vw, 4.5rem); }
     .hero-seal { position: static; margin-top: 30px; }
+    .hero-scrawl { white-space: normal; }
+    .mode-expose .hero-extra-stamps {
+      position: static; flex-direction: row; flex-wrap: wrap; gap: 12px;
+      align-items: flex-start; margin-top: 22px;
+    }
     .article-grid { grid-template-columns: 1fr; gap: 6px; padding: 32px 0 44px; }
     .article-numeral { font-size: 60px; }
     .article-stamp { position: static; margin-top: 18px; display: inline-block; }
+    /* the Exposé 1.5x upscale bled stamps off the left edge on phones */
+    .mode-expose .article-stamp { transform: none; }
     .ratify, .footer { margin-left: -20px; margin-right: -20px; padding-left: 20px; padding-right: 20px; }
     .footer-grid { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 430px) {
+    .topbar-mark svg { width: 122px; }
+    /* drop the redundant "ARTICLE" word; the big numeral + "/ 11" carry the meaning */
+    .topbar-counter .u-label:first-child { display: none; }
+    .footer-cols { grid-template-columns: 1fr; }
+    .article-clause { font-size: 1.3rem; }
   }
   @media (prefers-reduced-motion: reduce) {
     .article { opacity: 1; transform: none; transition: none; }
